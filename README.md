@@ -205,6 +205,60 @@ To run this script on your data, update the paths.
 
 
 
+## Anatomical codes for model 100 (SNOMED CT)
+
+[`resources/vibesegmentator_snomed_mapping.csv`](resources/vibesegmentator_snomed_mapping.csv) proposes SNOMED CT codes for the labels of model 100, for use in DICOM Segmentation objects. The segmentation output itself is unchanged. See the [draft notice](resources/vibesegmentator_snomed_mapping.NOTICE.md) next to the file.
+
+**Applies to:** Dataset 100, `dataset_release` 1.5 only. Other models (`--dataset_id 12`, `99`, ...) use other label sets, and some share label names with model 100. Do not use this file for them, and do not merge it with the table of another segmentation model.
+
+### Check the label set
+
+The label-set fingerprint of model 100 is
+
+```
+14b671a90221215bbe88a194a6d026cb71426447dcca25b23f342ead47696c51
+```
+
+It is the SHA-256 of `labels` in the model's `dataset.json`, written as JSON `{"id": "name"}` for IDs 0-73:
+
+```python
+import hashlib, json
+labels = json.load(open("dataset.json"))["labels"]
+d = {str(i): n for n, i in labels.items()}
+print(hashlib.sha256(json.dumps(d, sort_keys=True, separators=(",", ":")).encode()).hexdigest())
+```
+
+The fingerprint covers label IDs and names only. It does **not** check the integrity or the version of the checkpoint files: different or damaged weights with the same label list have the same fingerprint.
+
+### Coverage
+
+Every label ID from 1 to 72 has one row. `coverage_status` says what the row means:
+
+| Status | Labels | Meaning |
+|---|---|---|
+| `SUPPORTED` | 60 | Code proposed for this label |
+| `SCOPE_LIMITED` | 5 | The code does not match the label precisely; read `scope_note` (`intestine`, `muscle_other`, `inner_fat`, `spinal_channel`, `bone_other`) |
+| `UNRESOLVED` | 6 | No code yet: `hip_left/right`, `iliac_artery_left/right`, `iliac_vena_left/right` |
+| `EXCLUDED_CT_ONLY` | 1 | `rib (ct only)`; no code |
+
+**Evidence limitation.** For 54 of the 60 `SUPPORTED` labels, the only definition available for choosing the code was the label name. The codes have not been anatomically validated against the masks. A row does not mean that a label is ready for clinical or production use.
+
+### Labels without a code
+
+The seven rows without a code are intentional. A converter should refuse a mask that contains one of these labels. Please do not fill the rows with a generic code, and do not drop or skip the label silently. Any exclusion needs an explicit, recorded step.
+
+### Use with CloudSegmentator
+
+The output conversion notebook of CloudSegmentator (checked at commit `bffaff4`) can read this file, with these limits:
+
+- **Identity.** It looks labels up by name only and ignores `model` and `label_id`. It cannot detect swapped label names or the label list of another dataset, and would then write wrong codes without an error. The dataset, the label-set fingerprint and the complete ID-to-name list must be checked before this file is used there.
+- **Qualifications.** It does not carry `coverage_status` or `scope_note` into the DICOM object. A `SCOPE_LIMITED` label appears there like any other, for example `muscle_other` as "Skeletal muscle structure".
+- **Labels without a code.** One such label blocks the whole segmentation object of that mask. The error is recorded for the mask, and the run may continue with other masks.
+
+### Label names
+
+`label_name` follows `dataset.json`. Two names differ elsewhere: ID 20 is `rib (ct only)` (above: `unused`) and ID 66 is `muscle_other` (above: `muscle`).
+
 ## How to Cite
 Open access paper: [doi:10.1007/s00330-025-12035-9](https://doi.org/10.1007/s00330-025-12035-9)
 

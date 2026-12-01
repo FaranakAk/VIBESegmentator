@@ -1,0 +1,73 @@
+model,label_name,label_id,SegmentedPropertyCategoryCodeSequence.CodingSchemeDesignator,SegmentedPropertyCategoryCodeSequence.CodeValue,SegmentedPropertyCategoryCodeSequence.CodeMeaning,SegmentedPropertyTypeCodeSequence.CodingSchemeDesignator,SegmentedPropertyTypeCodeSequence.CodeValue,SegmentedPropertyTypeCodeSequence.CodeMeaning,SegmentedPropertyTypeModifierCodeSequence.CodingSchemeDesignator,SegmentedPropertyTypeModifierCodeSequence.CodeValue,SegmentedPropertyTypeModifierCodeSequence.CodeMeaning,AnatomicRegionSequence.CodingSchemeDesignator,AnatomicRegionSequence.CodeValue,AnatomicRegionSequence.CodeMeaning,AnatomicRegionModifierSequence.CodingSchemeDesignator,AnatomicRegionModifierSequence.CodeValue,AnatomicRegionModifierSequence.CodeMeaning,recommendedDisplayRGBValue,coverage_status,scope_note,open_questions
+vibesegmentator_100,spleen,1,SCT,123037004,Anatomical Structure,SCT,78961009,Spleen,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,kidney_right,2,SCT,123037004,Anatomical Structure,SCT,64033007,Kidney,SCT,24028007,Right,,,,,,,,SUPPORTED,,
+vibesegmentator_100,kidney_left,3,SCT,123037004,Anatomical Structure,SCT,64033007,Kidney,SCT,7771000,Left,,,,,,,,SUPPORTED,,
+vibesegmentator_100,gallbladder,4,SCT,123037004,Anatomical Structure,SCT,28231008,Gallbladder,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,liver,5,SCT,123037004,Anatomical Structure,SCT,10200004,Liver,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,stomach,6,SCT,123037004,Anatomical Structure,SCT,69695003,Stomach,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,pancreas,7,SCT,123037004,Anatomical Structure,SCT,15776009,Pancreas,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,adrenal_gland_right,8,SCT,123037004,Anatomical Structure,SCT,23451007,Adrenal gland,SCT,24028007,Right,,,,,,,,SUPPORTED,,
+vibesegmentator_100,adrenal_gland_left,9,SCT,123037004,Anatomical Structure,SCT,23451007,Adrenal gland,SCT,7771000,Left,,,,,,,,SUPPORTED,,
+vibesegmentator_100,lung_upper_lobe_left,10,SCT,123037004,Anatomical Structure,SCT,45653009,Upper lobe of lung,SCT,7771000,Left,,,,,,,,SUPPORTED,,
+vibesegmentator_100,lung_lower_lobe_left,11,SCT,123037004,Anatomical Structure,SCT,90572001,Lower lobe of lung,SCT,7771000,Left,,,,,,,,SUPPORTED,,
+vibesegmentator_100,lung_upper_lobe_right,12,SCT,123037004,Anatomical Structure,SCT,45653009,Upper lobe of lung,SCT,24028007,Right,,,,,,,,SUPPORTED,,
+vibesegmentator_100,lung_middle_lobe_right,13,SCT,123037004,Anatomical Structure,SCT,72481006,Middle lobe of right lung,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,lung_lower_lobe_right,14,SCT,123037004,Anatomical Structure,SCT,90572001,Lower lobe of lung,SCT,24028007,Right,,,,,,,,SUPPORTED,,
+vibesegmentator_100,esophagus,15,SCT,123037004,Anatomical Structure,SCT,32849002,Esophagus,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,trachea,16,SCT,123037004,Anatomical Structure,SCT,44567001,Trachea,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,thyroid_gland,17,SCT,123037004,Anatomical Structure,SCT,69748006,Thyroid,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,intestine,18,SCT,123037004,Anatomical Structure,SCT,113276009,Intestinal structure,,,,,,,,,,,SCOPE_LIMITED,Scope-limited: the model combines colon and small bowel in this label and identifies the duodenum separately as label 19. The proposed code does not capture this distinction precisely.,D12c
+vibesegmentator_100,duodenum,19,SCT,123037004,Anatomical Structure,SCT,38848004,Duodenum,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,rib (ct only),20,,,,,,,,,,,,,,,,,EXCLUDED_CT_ONLY,Excluded from the MRI dictionary: documented as CT only (README: unused). Not coded.,D05
+vibesegmentator_100,urinary_bladder,21,SCT,123037004,Anatomical Structure,SCT,89837001,Bladder,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,prostate,22,SCT,123037004,Anatomical Structure,SCT,41216001,Prostate,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,sacrum,23,SCT,123037004,Anatomical Structure,SCT,54735007,Sacrum,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,heart,24,SCT,123037004,Anatomical Structure,SCT,80891009,Heart,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,aorta,25,SCT,123037004,Anatomical Structure,SCT,15825003,Aorta,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,pulmonary_vein,26,SCT,123037004,Anatomical Structure,SCT,122972007,Pulmonary vein,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,brachiocephalic_trunk,27,SCT,123037004,Anatomical Structure,SCT,12691009,Innominate artery,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,subclavian_artery_right,28,SCT,123037004,Anatomical Structure,SCT,36765005,Subclavian artery,SCT,24028007,Right,,,,,,,,SUPPORTED,,
+vibesegmentator_100,subclavian_artery_left,29,SCT,123037004,Anatomical Structure,SCT,36765005,Subclavian artery,SCT,7771000,Left,,,,,,,,SUPPORTED,,
+vibesegmentator_100,common_carotid_artery_right,30,SCT,123037004,Anatomical Structure,SCT,32062004,Common carotid artery,SCT,24028007,Right,,,,,,,,SUPPORTED,,
+vibesegmentator_100,common_carotid_artery_left,31,SCT,123037004,Anatomical Structure,SCT,32062004,Common carotid artery,SCT,7771000,Left,,,,,,,,SUPPORTED,,
+vibesegmentator_100,brachiocephalic_vein_left,32,SCT,123037004,Anatomical Structure,SCT,8887007,Innominate vein,SCT,7771000,Left,,,,,,,,SUPPORTED,,
+vibesegmentator_100,brachiocephalic_vein_right,33,SCT,123037004,Anatomical Structure,SCT,8887007,Innominate vein,SCT,24028007,Right,,,,,,,,SUPPORTED,,
+vibesegmentator_100,atrial_appendage_left,34,SCT,123037004,Anatomical Structure,SCT,68786006,Structure of auricular appendage,SCT,7771000,Left,,,,,,,,SUPPORTED,,
+vibesegmentator_100,superior_vena_cava,35,SCT,123037004,Anatomical Structure,SCT,48345005,Superior vena cava,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,inferior_vena_cava,36,SCT,123037004,Anatomical Structure,SCT,64131007,Inferior vena cava,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,portal_vein_and_splenic_vein,37,SCT,123037004,Anatomical Structure,SCT,110765007,"Portal vein and splenic vein, CS",,,,,,,,,,,SUPPORTED,Combined class: this label represents the portal and splenic veins together. The proposed code was not found in the checked DICOM context groups.,D10b
+vibesegmentator_100,iliac_artery_left,38,,,,,,,,,,,,,,,,,UNRESOLVED,"Not coded: the extent of this label (common iliac only, or common and external iliac) is unresolved.",D12a; Q-VIBE-1
+vibesegmentator_100,iliac_artery_right,39,,,,,,,,,,,,,,,,,UNRESOLVED,"Not coded: the extent of this label (common iliac only, or common and external iliac) is unresolved.",D12a; Q-VIBE-1
+vibesegmentator_100,iliac_vena_left,40,,,,,,,,,,,,,,,,,UNRESOLVED,"Not coded: the extent of this label (common iliac only, or common and external iliac) is unresolved.",D12a; Q-VIBE-1
+vibesegmentator_100,iliac_vena_right,41,,,,,,,,,,,,,,,,,UNRESOLVED,"Not coded: the extent of this label (common iliac only, or common and external iliac) is unresolved.",D12a; Q-VIBE-1
+vibesegmentator_100,humerus_left,42,SCT,123037004,Anatomical Structure,SCT,85050009,Humerus,SCT,7771000,Left,,,,,,,,SUPPORTED,,
+vibesegmentator_100,humerus_right,43,SCT,123037004,Anatomical Structure,SCT,85050009,Humerus,SCT,24028007,Right,,,,,,,,SUPPORTED,,
+vibesegmentator_100,scapula_left,44,SCT,123037004,Anatomical Structure,SCT,79601000,Scapula,SCT,7771000,Left,,,,,,,,SUPPORTED,,
+vibesegmentator_100,scapula_right,45,SCT,123037004,Anatomical Structure,SCT,79601000,Scapula,SCT,24028007,Right,,,,,,,,SUPPORTED,,
+vibesegmentator_100,clavicula_left,46,SCT,123037004,Anatomical Structure,SCT,51299004,Clavicle,SCT,7771000,Left,,,,,,,,SUPPORTED,,
+vibesegmentator_100,clavicula_right,47,SCT,123037004,Anatomical Structure,SCT,51299004,Clavicle,SCT,24028007,Right,,,,,,,,SUPPORTED,,
+vibesegmentator_100,femur_left,48,SCT,123037004,Anatomical Structure,SCT,71341001,Femur,SCT,7771000,Left,,,,,,,,SUPPORTED,,
+vibesegmentator_100,femur_right,49,SCT,123037004,Anatomical Structure,SCT,71341001,Femur,SCT,24028007,Right,,,,,,,,SUPPORTED,,
+vibesegmentator_100,hip_left,50,,,,,,,,,,,,,,,,,UNRESOLVED,"Not coded: the structure and extent meant by this label (hip bone, ilium or hip region) are unresolved.",D08; Q-VIBE-4 (new)
+vibesegmentator_100,hip_right,51,,,,,,,,,,,,,,,,,UNRESOLVED,"Not coded: the structure and extent meant by this label (hip bone, ilium or hip region) are unresolved.",D08; Q-VIBE-4 (new)
+vibesegmentator_100,spinal_cord,52,SCT,123037004,Anatomical Structure,SCT,2748008,Spinal cord,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,gluteus_maximus_left,53,SCT,123037004,Anatomical Structure,SCT,206007,Structure of gluteus maximus muscle,SCT,7771000,Left,,,,,,,,SUPPORTED,,
+vibesegmentator_100,gluteus_maximus_right,54,SCT,123037004,Anatomical Structure,SCT,206007,Structure of gluteus maximus muscle,SCT,24028007,Right,,,,,,,,SUPPORTED,,
+vibesegmentator_100,gluteus_medius_left,55,SCT,123037004,Anatomical Structure,SCT,78333006,Structure of gluteus medius muscle,SCT,7771000,Left,,,,,,,,SUPPORTED,,
+vibesegmentator_100,gluteus_medius_right,56,SCT,123037004,Anatomical Structure,SCT,78333006,Structure of gluteus medius muscle,SCT,24028007,Right,,,,,,,,SUPPORTED,,
+vibesegmentator_100,gluteus_minimus_left,57,SCT,123037004,Anatomical Structure,SCT,75297007,Structure of gluteus minimus muscle,SCT,7771000,Left,,,,,,,,SUPPORTED,,
+vibesegmentator_100,gluteus_minimus_right,58,SCT,123037004,Anatomical Structure,SCT,75297007,Structure of gluteus minimus muscle,SCT,24028007,Right,,,,,,,,SUPPORTED,,
+vibesegmentator_100,autochthon_left,59,SCT,123037004,Anatomical Structure,SCT,244849004,Structure of deep muscle of posterior region of trunk,SCT,7771000,Left,,,,,,,,SUPPORTED,,
+vibesegmentator_100,autochthon_right,60,SCT,123037004,Anatomical Structure,SCT,244849004,Structure of deep muscle of posterior region of trunk,SCT,24028007,Right,,,,,,,,SUPPORTED,,
+vibesegmentator_100,iliopsoas_left,61,SCT,123037004,Anatomical Structure,SCT,68455001,Structure of iliopsoas muscle,SCT,7771000,Left,,,,,,,,SUPPORTED,,
+vibesegmentator_100,iliopsoas_right,62,SCT,123037004,Anatomical Structure,SCT,68455001,Structure of iliopsoas muscle,SCT,24028007,Right,,,,,,,,SUPPORTED,,
+vibesegmentator_100,sternum,63,SCT,123037004,Anatomical Structure,SCT,56873002,Sternum,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,costal_cartilages,64,SCT,123037004,Anatomical Structure,SCT,50016007,Costal Cartilage,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,subcutaneous_fat,65,SCT,85756007,Tissue,SCT,67769002,Subcutaneous fatty tissue,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,muscle_other,66,SCT,85756007,Tissue,SCT,127954009,Skeletal muscle structure,,,,,,,,,,,SCOPE_LIMITED,Scope-limited residual class: muscle not otherwise labelled. The code names skeletal muscle in general and does not express 'other'.,D07
+vibesegmentator_100,inner_fat,67,SCT,85756007,Tissue,SCT,55603005,Fat,,,,SCT,22943007,Trunk,,,,,SCOPE_LIMITED,Scope-limited residual class: visceral (inner) fat. Adipose tissue with region trunk is broader than the label and provisional; extent is unresolved.,D07; Q-VIBE-3
+vibesegmentator_100,IVD,68,SCT,123037004,Anatomical Structure,SCT,360499006,Structure of intervertebral disc,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,vertebra_body,69,SCT,123037004,Anatomical Structure,SCT,3572006,Structure of body of vertebra,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,vertebra_posterior_elements,70,SCT,123037004,Anatomical Structure,SCT,280721008,Posterior vertebral element,,,,,,,,,,,SUPPORTED,,
+vibesegmentator_100,spinal_channel,71,SCT,123037004,Anatomical Structure,SCT,61853006,Spinal canal structure,,,,,,,,,,,SCOPE_LIMITED,Scope-limited: the anatomical contents represented by this label are not fully defined. The spinal cord is labelled separately as ID 52. The proposed code does not resolve the uncertainty concerning the channel contents.,D12b; Q-VIBE-2
+vibesegmentator_100,bone_other,72,SCT,85756007,Tissue,SCT,3138006,Bone,,,,,,,,,,,SCOPE_LIMITED,Scope-limited residual class: bone not otherwise labelled. The code names bone tissue in general and does not express 'other'.,D07
